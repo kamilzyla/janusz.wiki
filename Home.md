@@ -1,1 +1,10 @@
-Welcome to the janusz wiki!
+### Team
+* Michał Żak
+* Kamil Żyła
+
+### Organizational matters
+* We are having a release every two weeks. At the end of each cycle we meet to have beer, assess our progress and set goals for the next release.
+* Our budget: 500 PLN per person.
+
+### Notes
+* Mouse name ideas: Monadic Mouse, Żmirłacz, Jerry, Panda++.
