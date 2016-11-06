@@ -6,6 +6,8 @@
 
 ## Competitions
 
+Good calendar: http://www.forbot.pl/forum/events.php?mode=view
+
 ### Robomaticon
 * Date: Not yet announced. Most likely the beginning of March 2017.
 * WWW page: http://www.robomaticon.pl/
